@@ -4,7 +4,7 @@ const mongoose = require("mongoose");
 const { Server } = require("socket.io");
 
 const app = require("./app");
-const { startMarketFeed } = require("./services/marketdataService");
+const { startMarketFeed } = require("./services/marketDataService");
 
 const PORT = process.env.PORT || 3002;
 const uri = process.env.MONGO_URL;
